@@ -1,0 +1,14 @@
+ref  forward NTT        secrets 1000 distinct traces 1 instructions [20328]
+ref  poly_ntt           secrets 1000 distinct traces 1 instructions [24173]
+ref  inverse NTT        secrets 1000 distinct traces 1 instructions [37615]
+ref  multiply and add   secrets 1000 distinct traces 1 instructions [27051]
+ref  encapsulation      messages 100 distinct traces 1 instructions [729739]
+ref emulated key exchange correct: True
+ref  decapsulation      secret keys 100 distinct traces 1 instructions [880781]
+dpsi forward NTT        secrets 1000 distinct traces 1 instructions [16006]
+dpsi poly_ntt           secrets 1000 distinct traces 1 instructions [16007]
+dpsi inverse NTT        secrets 1000 distinct traces 1 instructions [19263]
+dpsi multiply and add   secrets 1000 distinct traces 1 instructions [16602]
+dpsi encapsulation      messages 100 distinct traces 1 instructions [626946]
+dpsi emulated key exchange correct: True
+dpsi decapsulation      secret keys 100 distinct traces 1 instructions [732855]
