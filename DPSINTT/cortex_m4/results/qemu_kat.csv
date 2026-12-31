@@ -1,0 +1,3 @@
+variant,qemu_exit_code,tests,firmware_result,ek_match_fips203,dk_match_fips203,ciphertext_match_fips203,shared_key_match_fips203,decaps_ok,tampered_rejected,pass
+ref,0,25,PASS,25,25,25,25,25,25,True
+dpsi,0,25,PASS,25,25,25,25,25,25,True

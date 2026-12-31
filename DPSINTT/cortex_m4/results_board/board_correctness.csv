@@ -1,0 +1,5 @@
+variant,clock,flash_acr,kat_tests,kat_lines_identical_to_qemu,kat_result_pass,poly_mul_k2_tests,poly_mul_k2_exact,ntt_invntt_roundtrip_tests,ntt_invntt_roundtrip_exact,roundtrip_unreduced_input_exact_info,peak_abs_after_poly_ntt,peak_abs_after_basemul_acc,peak_abs_after_invntt,kem_tests,kem_decaps_ok,kem_tampered_rejected,all_checks_pass
+Real Kyber-512 (PQClean reference C),"16 MHz, 0 wait states",0x00000600,25,True,True,1004,1004,1004,1004,1004,1664,1664,1679,100,100,100,True
+Real Kyber-512 (PQClean reference C),"120 MHz, 5 wait states + ART cache",0x00000705,25,True,True,1004,1004,1004,1004,1004,1664,1664,1679,100,100,100,True
+Kyber-512 with DPSI-NTT v2,"16 MHz, 0 wait states",0x00000600,25,True,True,1004,1004,1004,1004,2,12860,1664,1827,100,100,100,True
+Kyber-512 with DPSI-NTT v2,"120 MHz, 5 wait states + ART cache",0x00000705,25,True,True,1004,1004,1004,1004,2,12860,1664,1827,100,100,100,True

@@ -1,0 +1,7 @@
+variant,function,tests,exact_mod_q,max_abs_output,int16_safe
+ref,ntt,1000,1000,12646,True
+ref,invntt,1000,1000,1679,True
+ref,basemul_acc_k2,1000,1000,1664,True
+dpsi,ntt,1000,1000,12646,True
+dpsi,invntt,1000,1000,1803,True
+dpsi,basemul_acc_k2,1000,1000,1664,True

@@ -1,0 +1,64 @@
+# 19 polynomial functions and Keccak, all inputs secret
+== ref
+{"function": "PQCLEAN_MLKEM512_CLEAN_ntt", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 2823, "errors": "", "seconds": 15.5} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_invntt", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 5509, "errors": "", "seconds": 36.0} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_ntt", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 3593, "errors": "", "seconds": 20.4} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_invntt_tomont", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 5510, "errors": "", "seconds": 39.0} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_polyvec_basemul_acc_montgomery", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 4233, "errors": "", "seconds": 41.0} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_reduce", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 769, "errors": "", "seconds": 4.4} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_tomont", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 769, "errors": "", "seconds": 4.2} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_add", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 257, "errors": "", "seconds": 1.6} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_sub", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 257, "errors": "", "seconds": 1.7} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_tomsg", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 33, "errors": "", "seconds": 1.3} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_frommsg", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 801, "errors": "", "seconds": 5.3} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_compress", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 34, "errors": "", "seconds": 1.8} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_polyvec_compress", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 131, "errors": "", "seconds": 3.6} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_tobytes", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 129, "errors": "", "seconds": 2.3} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_frombytes", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 129, "errors": "", "seconds": 1.9} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_cbd_eta1", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 65, "errors": "", "seconds": 1.8} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_cbd_eta2", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 33, "errors": "", "seconds": 1.2} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_verify", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 196, "errors": "", "seconds": 1.8} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_cmov", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 13, "errors": "", "seconds": 0.1} values not named sec: []
+{"function": "KeccakF1600_StatePermute", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 159, "errors": "", "seconds": 8.8} values not named sec: []
+== dpsi
+{"function": "PQCLEAN_MLKEM512_CLEAN_ntt", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 2280, "errors": "", "seconds": 14.9} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_invntt", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 2737, "errors": "", "seconds": 20.2} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_ntt", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 2281, "errors": "", "seconds": 13.4} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_invntt_tomont", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 2738, "errors": "", "seconds": 18.5} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_polyvec_basemul_acc_montgomery", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 1923, "errors": "", "seconds": 23.7} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_reduce", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 769, "errors": "", "seconds": 5.9} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_tomont", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 769, "errors": "", "seconds": 6.7} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_add", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 257, "errors": "", "seconds": 2.5} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_sub", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 257, "errors": "", "seconds": 2.3} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_tomsg", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 33, "errors": "", "seconds": 2.0} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_frommsg", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 801, "errors": "", "seconds": 7.1} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_compress", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 34, "errors": "", "seconds": 2.3} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_polyvec_compress", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 131, "errors": "", "seconds": 5.2} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_tobytes", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 129, "errors": "", "seconds": 2.2} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_frombytes", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 129, "errors": "", "seconds": 2.1} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_cbd_eta1", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 65, "errors": "", "seconds": 1.8} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_poly_cbd_eta2", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 33, "errors": "", "seconds": 1.3} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_verify", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 196, "errors": "", "seconds": 1.9} values not named sec: []
+{"function": "PQCLEAN_MLKEM512_CLEAN_cmov", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 13, "errors": "", "seconds": 0.1} values not named sec: []
+{"function": "KeccakF1600_StatePermute", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 159, "errors": "", "seconds": 12.1} values not named sec: []
+# complete phases, DPSI-NTT
+== dpsi
+{"function": "PQCLEAN_MLKEM512_CLEAN_crypto_kem_keypair_derand", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 35542, "errors": "", "seconds": 1171.2} values not named sec: []
+== dpsi
+{"function": "PQCLEAN_MLKEM512_CLEAN_crypto_kem_enc_derand", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 40089, "errors": "", "seconds": 696.3} values not named sec: []
+== dpsi
+{"function": "PQCLEAN_MLKEM512_CLEAN_crypto_kem_dec", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 51525, "errors": "", "seconds": 565.9} values not named sec: []
+# complete phases, reference
+== ref
+{"function": "PQCLEAN_MLKEM512_CLEAN_crypto_kem_keypair_derand", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 43869, "errors": "", "seconds": 1273.8} values not named sec: []
+== ref
+{"function": "PQCLEAN_MLKEM512_CLEAN_crypto_kem_enc_derand", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 57959, "errors": "", "seconds": 770.3} values not named sec: []
+== ref
+{"function": "PQCLEAN_MLKEM512_CLEAN_crypto_kem_dec", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 77101, "errors": "", "seconds": 679.7} values not named sec: []
+# same analysis with known secrets: are the outputs right?
+{"function": "PQCLEAN_MLKEM512_CLEAN_crypto_kem_enc_derand", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 40089, "errors": "", "seconds": 483.7} values not named sec: []
+dpsi crypto_kem_enc_derand outputs correct: True
+{"function": "PQCLEAN_MLKEM512_CLEAN_crypto_kem_dec", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 51525, "errors": "", "seconds": 696.2} values not named sec: []
+dpsi crypto_kem_dec outputs correct: True
+{"function": "PQCLEAN_MLKEM512_CLEAN_crypto_kem_enc_derand", "constant_time": true, "violations": 0, "violation_detail": "", "paths_returned": 1, "basic_blocks_executed": 57959, "errors": "", "seconds": 734.9} values not named sec: []
+ref crypto_kem_enc_derand outputs correct: True

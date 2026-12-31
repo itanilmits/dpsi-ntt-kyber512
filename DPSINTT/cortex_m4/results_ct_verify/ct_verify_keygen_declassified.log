@@ -1,0 +1,2 @@
+﻿ref {'function': 'crypto_kem_keypair_derand', 'completed': True, 'paths_returned': 1, 'max_parallel_paths': 1, 'basic_blocks_executed': 43869, 'violations': 0, 'violation_detail': '', 'errors': '', 'seconds': 657.9, 'constant_time': True, 'declassified_calls': 1}
+dpsi {'function': 'crypto_kem_keypair_derand', 'completed': True, 'paths_returned': 1, 'max_parallel_paths': 1, 'basic_blocks_executed': 35542, 'violations': 0, 'violation_detail': '', 'errors': '', 'seconds': 595.2, 'constant_time': True, 'declassified_calls': 1}

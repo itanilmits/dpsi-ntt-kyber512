@@ -1,0 +1,3 @@
+variant,firmware_flash_bytes,ntt_bytes,invntt_bytes,basemul_bytes
+Real Kyber-512 (PQClean reference C),13908,160,232,220
+Kyber-512 with DPSI-NTT v2,15004,632,708,386

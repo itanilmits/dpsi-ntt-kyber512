@@ -1,0 +1,33 @@
+variant,clock,name,runs,cycles_min,cycles_median,cycles_max,time_us_median
+Real Kyber-512 (PQClean reference C),"16 MHz, 0 wait states",ntt_raw,101,28689,28689,28693,1793.1
+Real Kyber-512 (PQClean reference C),"16 MHz, 0 wait states",poly_ntt,101,33571,33571,33575,2098.2
+Real Kyber-512 (PQClean reference C),"16 MHz, 0 wait states",invntt,101,47279,47279,47284,2954.9
+Real Kyber-512 (PQClean reference C),"16 MHz, 0 wait states",basemul_acc_k2,101,38785,38785,38786,2424.1
+Real Kyber-512 (PQClean reference C),"16 MHz, 0 wait states",poly_mul_k2_full,101,220355,220355,220357,13772.2
+Real Kyber-512 (PQClean reference C),"16 MHz, 0 wait states",kem_keygen,101,896239,896658,918027,56041.1
+Real Kyber-512 (PQClean reference C),"16 MHz, 0 wait states",kem_encaps,101,1001008,1001008,1001008,62563.0
+Real Kyber-512 (PQClean reference C),"16 MHz, 0 wait states",kem_decaps,101,1213269,1213269,1213269,75829.3
+Real Kyber-512 (PQClean reference C),"120 MHz, 5 wait states + ART cache",ntt_raw,101,28869,28869,28956,240.6
+Real Kyber-512 (PQClean reference C),"120 MHz, 5 wait states + ART cache",poly_ntt,101,33751,33751,33808,281.3
+Real Kyber-512 (PQClean reference C),"120 MHz, 5 wait states + ART cache",invntt,101,47449,47449,47553,395.4
+Real Kyber-512 (PQClean reference C),"120 MHz, 5 wait states + ART cache",basemul_acc_k2,101,38890,38890,39075,324.1
+Real Kyber-512 (PQClean reference C),"120 MHz, 5 wait states + ART cache",poly_mul_k2_full,101,221322,221322,221480,1844.4
+Real Kyber-512 (PQClean reference C),"120 MHz, 5 wait states + ART cache",kem_keygen,101,1326173,1326598,1363731,11055.0
+Real Kyber-512 (PQClean reference C),"120 MHz, 5 wait states + ART cache",kem_encaps,101,1416070,1416070,1416070,11800.6
+Real Kyber-512 (PQClean reference C),"120 MHz, 5 wait states + ART cache",kem_decaps,101,1629268,1629268,1629271,13577.2
+Kyber-512 with DPSI-NTT v2,"16 MHz, 0 wait states",ntt_raw,101,20464,20464,20474,1279.0
+Kyber-512 with DPSI-NTT v2,"16 MHz, 0 wait states",poly_ntt,101,20465,20465,20475,1279.1
+Kyber-512 with DPSI-NTT v2,"16 MHz, 0 wait states",invntt,101,23960,23960,23970,1497.5
+Kyber-512 with DPSI-NTT v2,"16 MHz, 0 wait states",basemul_acc_k2,101,21961,21961,21964,1372.6
+Kyber-512 with DPSI-NTT v2,"16 MHz, 0 wait states",poly_mul_k2_full,101,127804,127804,127805,7987.8
+Kyber-512 with DPSI-NTT v2,"16 MHz, 0 wait states",kem_keygen,101,810888,811307,832675,50706.7
+Kyber-512 with DPSI-NTT v2,"16 MHz, 0 wait states",kem_encaps,101,843027,843027,843027,52689.2
+Kyber-512 with DPSI-NTT v2,"16 MHz, 0 wait states",kem_decaps,101,982409,982409,982409,61400.6
+Kyber-512 with DPSI-NTT v2,"120 MHz, 5 wait states + ART cache",ntt_raw,101,20631,20631,20930,171.9
+Kyber-512 with DPSI-NTT v2,"120 MHz, 5 wait states + ART cache",poly_ntt,101,20637,20637,20931,172.0
+Kyber-512 with DPSI-NTT v2,"120 MHz, 5 wait states + ART cache",invntt,101,24132,24132,24512,201.1
+Kyber-512 with DPSI-NTT v2,"120 MHz, 5 wait states + ART cache",basemul_acc_k2,101,22056,22056,22234,183.8
+Kyber-512 with DPSI-NTT v2,"120 MHz, 5 wait states + ART cache",poly_mul_k2_full,101,129139,129139,129261,1076.2
+Kyber-512 with DPSI-NTT v2,"120 MHz, 5 wait states + ART cache",kem_keygen,101,1239188,1239613,1276685,10330.1
+Kyber-512 with DPSI-NTT v2,"120 MHz, 5 wait states + ART cache",kem_encaps,101,1256688,1256688,1256688,10472.4
+Kyber-512 with DPSI-NTT v2,"120 MHz, 5 wait states + ART cache",kem_decaps,101,1397508,1397508,1397508,11645.9

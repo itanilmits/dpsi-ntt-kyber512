@@ -1,0 +1,3 @@
+variant,flash_bytes,ram_static_bytes,ntt_bytes,invntt_bytes,basemul_bytes,polyvec_basemul_acc_bytes
+Real Kyber-512 (PQClean reference C),20864,14160,160,232,92,56
+Kyber-512 with DPSI-NTT v2,21960,14160,632,708,0,38

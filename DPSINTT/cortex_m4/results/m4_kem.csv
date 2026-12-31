@@ -1,0 +1,7 @@
+operation,variant,instructions,cycles_low,cycles_mid,cycles_high,stack_bytes,montgomery,barrett,instructions_min,instructions_max,speedup_mid_vs_ref,instr_change_pct
+keygen,Real Kyber-512 (PQClean reference C),647658.7,828957.0,867236.6,1029790.3,6129.6,6656.0,2048.0,646656,662518,1.0,0.0
+encaps,Real Kyber-512 (PQClean reference C),731821.1,934659.2,986771.0,1167209.8,8792.0,9088.0,4736.0,730751,746684,1.0,0.0
+decaps,Real Kyber-512 (PQClean reference C),883318.1,1130795.0,1201834.5,1410465.9,9600.0,13312.0,6656.0,882285,898179,1.0,0.0
+keygen,Kyber-512 with DPSI-NTT v2,601623.7,756386.6,785667.2,941150.3,6129.6,5120.0,1536.0,600621,616483,1.1038,-7.11
+encaps,Kyber-512 with DPSI-NTT v2,628739.1,788538.8,822325.6,984592.8,8792.0,6400.0,1920.0,627669,643602,1.2,-14.09
+decaps,Kyber-512 with DPSI-NTT v2,734930.1,918658.6,963418.1,1146405.9,9600.0,9728.0,2560.0,733897,749791,1.2475,-16.8

@@ -1,0 +1,26 @@
+﻿ref   ntt              exact 1000/1000  max|out| 12646
+ref   invntt           exact 1000/1000  max|out| 1679
+ref   basemul_acc_k2   exact 1000/1000  max|out| 1664
+dpsi  ntt              exact 1000/1000  max|out| 12646
+dpsi  invntt           exact 1000/1000  max|out| 1803
+dpsi  basemul_acc_k2   exact 1000/1000  max|out| 1664
+{'variant': 'Real Kyber-512 (PQClean reference C)', 'seeds': 20, 'ek_identical_fips203': 20, 'dk_identical_fips203': 20, 'ciphertext_identical_fips203': 20, 'shared_key_identical_fips203': 20, 'decaps_recovers_key': 20, 'tampered_ct_rejected': 20}
+{'variant': 'Kyber-512 with DPSI-NTT v2', 'seeds': 20, 'ek_identical_fips203': 20, 'dk_identical_fips203': 20, 'ciphertext_identical_fips203': 20, 'shared_key_identical_fips203': 20, 'decaps_recovers_key': 20, 'tampered_ct_rejected': 20}
+
+function / operation                       variant                                    instr  cyc(mid)  stack   mont   barr speedup
+NTT (forward, raw)                         Real Kyber-512 (PQClean reference C)       20455     29973     64    896      0     1.0
+NTT (forward, raw)                         Kyber-512 with DPSI-NTT v2                 16090     21586     67    896      0  1.3885
+poly_ntt (forward + output reduction)      Real Kyber-512 (PQClean reference C)       24300     35876     80    896    256     1.0
+poly_ntt (forward + output reduction)      Kyber-512 with DPSI-NTT v2                 16091     21589     67    896      0  1.6618
+inverse NTT (incl. scaling)                Real Kyber-512 (PQClean reference C)       37742     52926     72   1152    896     1.0
+inverse NTT (incl. scaling)                Kyber-512 with DPSI-NTT v2                 19303     25816     72   1024    128  2.0501
+base multiplication + accumulate, k = 2    Real Kyber-512 (PQClean reference C)       27051     41066    580   1280    256     1.0
+base multiplication + accumulate, k = 2    Kyber-512 with DPSI-NTT v2                 16602     22779    104    512    256  1.8028
+keygen                                     Real Kyber-512 (PQClean reference C)    647658.7  867236.6 6129.6 6656.0 2048.0     1.0
+encaps                                     Real Kyber-512 (PQClean reference C)    731821.1  986771.0 8792.0 9088.0 4736.0     1.0
+decaps                                     Real Kyber-512 (PQClean reference C)    883318.1 1201834.5 9600.0 13312.0 6656.0     1.0
+keygen                                     Kyber-512 with DPSI-NTT v2              601623.7  785667.2 6129.6 5120.0 1536.0  1.1038
+encaps                                     Kyber-512 with DPSI-NTT v2              628739.1  822325.6 8792.0 6400.0 1920.0     1.2
+decaps                                     Kyber-512 with DPSI-NTT v2              734930.1  963418.1 9600.0 9728.0 2560.0  1.2475
+{'variant': 'Real Kyber-512 (PQClean reference C)', 'firmware_flash_bytes': 13908, 'ntt_bytes': 160, 'invntt_bytes': 232, 'basemul_bytes': 220}
+{'variant': 'Kyber-512 with DPSI-NTT v2', 'firmware_flash_bytes': 15004, 'ntt_bytes': 632, 'invntt_bytes': 708, 'basemul_bytes': 386}

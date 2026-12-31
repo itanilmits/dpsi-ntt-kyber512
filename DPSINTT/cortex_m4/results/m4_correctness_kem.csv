@@ -1,0 +1,3 @@
+variant,seeds,ek_identical_fips203,dk_identical_fips203,ciphertext_identical_fips203,shared_key_identical_fips203,decaps_recovers_key,tampered_ct_rejected
+Real Kyber-512 (PQClean reference C),20,20,20,20,20,20,20
+Kyber-512 with DPSI-NTT v2,20,20,20,20,20,20,20

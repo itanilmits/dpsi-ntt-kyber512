@@ -1,0 +1,13 @@
+clock,name,speedup_of_means,ci95_low,ci95_high
+16mhz,poly_ntt,1.6404,1.6404,1.6404
+16mhz,invntt,1.9733,1.9733,1.9733
+16mhz,basemul_acc_k2,1.766,1.766,1.766
+16mhz,kem_keygen,1.1051,1.1047,1.1056
+16mhz,kem_encaps,1.1872,1.1867,1.1877
+16mhz,kem_decaps,1.2348,1.2344,1.2351
+120mhz,poly_ntt,1.6362,1.6362,1.6363
+120mhz,invntt,1.9669,1.9668,1.967
+120mhz,basemul_acc_k2,1.7625,1.7625,1.7625
+120mhz,kem_keygen,1.0701,1.0696,1.0706
+120mhz,kem_encaps,1.1267,1.1261,1.1272
+120mhz,kem_decaps,1.1657,1.1652,1.1661

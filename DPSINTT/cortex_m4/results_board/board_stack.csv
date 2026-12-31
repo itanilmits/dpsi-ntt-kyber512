@@ -1,0 +1,13 @@
+variant,name,board_stack_bytes,board_stack_bytes_120mhz,emulator_stack_bytes
+Real Kyber-512 (PQClean reference C),kem_keygen,6064,6064,6130
+Real Kyber-512 (PQClean reference C),kem_encaps,8728,8728,8792
+Real Kyber-512 (PQClean reference C),kem_decaps,9536,9536,9600
+Real Kyber-512 (PQClean reference C),poly_ntt,16,16,80
+Real Kyber-512 (PQClean reference C),invntt,8,8,72
+Real Kyber-512 (PQClean reference C),basemul_acc_k2,516,516,580
+Kyber-512 with DPSI-NTT v2,kem_keygen,6064,6064,6130
+Kyber-512 with DPSI-NTT v2,kem_encaps,8728,8728,8792
+Kyber-512 with DPSI-NTT v2,kem_decaps,9536,9536,9600
+Kyber-512 with DPSI-NTT v2,poly_ntt,4,4,67
+Kyber-512 with DPSI-NTT v2,invntt,8,8,72
+Kyber-512 with DPSI-NTT v2,basemul_acc_k2,40,40,104

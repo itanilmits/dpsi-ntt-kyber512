@@ -1,0 +1,9 @@
+function,variant,instructions,cycles_low,cycles_mid,cycles_high,stack_bytes,montgomery,barrett,code_bytes,speedup_mid_vs_ref,instr_change_pct
+"NTT (forward, raw)",Real Kyber-512 (PQClean reference C),20455,27157,29973,33833,64,896,0,160,1.0,0.0
+"NTT (forward, raw)",Kyber-512 with DPSI-NTT v2,16090,19387,21586,25073,67,896,0,632,1.3885,-21.34
+poly_ntt (forward + output reduction),Real Kyber-512 (PQClean reference C),24300,32291,35876,40505,80,896,256,28,1.0,0.0
+poly_ntt (forward + output reduction),Kyber-512 with DPSI-NTT v2,16091,19389,21589,25077,67,896,0,4,1.6618,-33.78
+inverse NTT (incl. scaling),Real Kyber-512 (PQClean reference C),37742,47543,52926,60736,72,1152,896,232,1.0,0.0
+inverse NTT (incl. scaling),Kyber-512 with DPSI-NTT v2,19303,23119,25816,30293,72,1024,128,708,2.0501,-48.86
+"base multiplication + accumulate, k = 2",Real Kyber-512 (PQClean reference C),27051,36836,41066,47601,580,1280,256,72,1.0,0.0
+"base multiplication + accumulate, k = 2",Kyber-512 with DPSI-NTT v2,16602,21048,22779,27457,104,512,256,348,1.8028,-38.63

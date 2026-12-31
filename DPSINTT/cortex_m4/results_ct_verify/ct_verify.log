@@ -1,0 +1,59 @@
+﻿== controls (must catch every leak_*, pass every ok_*)
+  control leak_branch  violations=1 -> OK  secret-dependent branch at 0x8000010 (leak_branch)
+  control leak_pred_store violations=1 -> OK  secret-predicated store at 0x800001e (leak_pred_store)
+  control leak_table   violations=1 -> OK  secret-dependent load address at 0x800003a (leak_table)
+  control leak_div     violations=1 -> OK  udiv with secret operand at 0x8000048 (leak_div)
+  control leak_loop    violations=14 -> OK  secret-dependent branch at 0x8000056 (leak_loop); secret-dependent branch at 0x800005c (leak_loop); secret-dependent branch at 0x8000060 (leak_loop); secret-dependent branch at 0x8000066 (leak_loop); secret-dependent branch at 0x800006a (leak_loop); secret-dependent branch at 0x800006e (leak_loop); secret-dependent branch at 0x8000072 (leak_loop); secret-dependent branch at 0x8000076 (leak_loop); secret-dependent branch at 0x800007a (leak_loop); secret-dependent branch at 0x800007e (leak_loop); secret-dependent branch at 0x8000082 (leak_loop); secret-dependent branch at 0x8000086 (leak_loop); secret-dependent branch at 0x800008a (leak_loop); secret-dependent branch at 0x800008e (leak_loop)
+  control ok_csub      violations=0 -> OK  
+  control ok_scan      violations=0 -> OK  
+  control ok_it_select violations=0 -> OK  
+
+== ref: dpsintt_ref_16mhz.elf  (6 UDIV/SDIV in the image, all hooked)
+  ntt                                CT=True  viol=0 blocks=   2823    25.2s  
+  invntt                             CT=True  viol=0 blocks=   5509    48.1s  
+  poly_ntt                           CT=True  viol=0 blocks=   3593    30.8s  
+  poly_invntt_tomont                 CT=True  viol=0 blocks=   5510    47.7s  
+  polyvec_basemul_acc_montgomery     CT=True  viol=0 blocks=   4233    36.3s  
+  poly_reduce                        CT=True  viol=0 blocks=    769     5.4s  
+  poly_tomont                        CT=True  viol=0 blocks=    769     5.6s  
+  poly_add                           CT=True  viol=0 blocks=    257     2.3s  
+  poly_sub                           CT=True  viol=0 blocks=    257     2.2s  
+  poly_tomsg                         CT=True  viol=0 blocks=     33     1.8s  
+  poly_frommsg                       CT=True  viol=0 blocks=    801     6.9s  
+  poly_compress                      CT=True  viol=0 blocks=     34     2.3s  
+  polyvec_compress                   CT=True  viol=0 blocks=    131     4.7s  
+  poly_tobytes                       CT=True  viol=0 blocks=    129     1.9s  
+  poly_frombytes                     CT=True  viol=0 blocks=    129     1.9s  
+  poly_cbd_eta1                      CT=True  viol=0 blocks=     65     1.7s  
+  poly_cbd_eta2                      CT=True  viol=0 blocks=     33     1.2s  
+  verify                             CT=True  viol=0 blocks=    196     1.6s  
+  cmov                               CT=True  viol=0 blocks=     13     0.1s  
+  crypto_kem_keypair_derand          CT=False viol=2 blocks=      0    60.8s secret-dependent branch at 0x80001be (PQCLEAN_MLKEM512_CLEAN_gen_matrix); secret-dependent branch at 0x8000204 (PQCLEAN_MLKEM512_CLEAN_gen_matrix) 
+  crypto_kem_enc_derand              CT=True  viol=0 blocks=  57959   749.2s  
+  crypto_kem_dec                     CT=True  viol=0 blocks=  77101   944.0s  
+  KeccakF1600_StatePermute           CT=True  viol=0 blocks=    159    12.7s  
+
+== dpsi: dpsintt_dpsi_16mhz.elf  (6 UDIV/SDIV in the image, all hooked)
+  ntt                                CT=True  viol=0 blocks=   2280    21.6s  
+  invntt                             CT=True  viol=0 blocks=   2737    24.5s  
+  poly_ntt                           CT=True  viol=0 blocks=   2281    20.0s  
+  poly_invntt_tomont                 CT=True  viol=0 blocks=   2738    24.3s  
+  polyvec_basemul_acc_montgomery     CT=True  viol=0 blocks=   1923    19.8s  
+  poly_reduce                        CT=True  viol=0 blocks=    769     5.5s  
+  poly_tomont                        CT=True  viol=0 blocks=    769     5.6s  
+  poly_add                           CT=True  viol=0 blocks=    257     2.3s  
+  poly_sub                           CT=True  viol=0 blocks=    257     2.3s  
+  poly_tomsg                         CT=True  viol=0 blocks=     33     1.8s  
+  poly_frommsg                       CT=True  viol=0 blocks=    801     7.1s  
+  poly_compress                      CT=True  viol=0 blocks=     34     2.3s  
+  polyvec_compress                   CT=True  viol=0 blocks=    131     4.9s  
+  poly_tobytes                       CT=True  viol=0 blocks=    129     2.0s  
+  poly_frombytes                     CT=True  viol=0 blocks=    129     1.9s  
+  poly_cbd_eta1                      CT=True  viol=0 blocks=     65     1.7s  
+  poly_cbd_eta2                      CT=True  viol=0 blocks=     33     1.1s  
+  verify                             CT=True  viol=0 blocks=    196     1.6s  
+  cmov                               CT=True  viol=0 blocks=     13     0.1s  
+  crypto_kem_keypair_derand          CT=False viol=2 blocks=      0    58.9s secret-dependent branch at 0x80001be (PQCLEAN_MLKEM512_CLEAN_gen_matrix); secret-dependent branch at 0x8000204 (PQCLEAN_MLKEM512_CLEAN_gen_matrix) 
+  crypto_kem_enc_derand              CT=True  viol=0 blocks=  40089   620.2s  
+  crypto_kem_dec                     CT=True  viol=0 blocks=  51525   758.0s  
+  KeccakF1600_StatePermute           CT=True  viol=0 blocks=    159    12.1s  

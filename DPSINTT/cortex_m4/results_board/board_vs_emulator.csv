@@ -1,0 +1,15 @@
+variant,name,board_16mhz_median,emulator_low,emulator_mid,emulator_high,board_over_emulator_mid,within_emulator_range,wait_state_cost_120mhz_vs_16mhz
+Real Kyber-512 (PQClean reference C),ntt_raw,28689,27157,29973,33833,0.957,True,1.006
+Kyber-512 with DPSI-NTT v2,ntt_raw,20464,19387,21586,25073,0.948,True,1.008
+Real Kyber-512 (PQClean reference C),poly_ntt,33571,32291,35876,40505,0.936,True,1.005
+Kyber-512 with DPSI-NTT v2,poly_ntt,20465,19389,21589,25077,0.948,True,1.008
+Real Kyber-512 (PQClean reference C),invntt,47279,47543,52926,60736,0.893,False,1.004
+Kyber-512 with DPSI-NTT v2,invntt,23960,23119,25816,30293,0.928,True,1.007
+Real Kyber-512 (PQClean reference C),basemul_acc_k2,38785,36836,41066,47601,0.944,True,1.003
+Kyber-512 with DPSI-NTT v2,basemul_acc_k2,21961,21048,22779,27457,0.964,True,1.004
+Real Kyber-512 (PQClean reference C),kem_keygen,896658,828957,867237,1029790,1.034,True,1.479
+Kyber-512 with DPSI-NTT v2,kem_keygen,811307,756387,785667,941150,1.033,True,1.528
+Real Kyber-512 (PQClean reference C),kem_encaps,1001008,934659,986771,1167210,1.014,True,1.415
+Kyber-512 with DPSI-NTT v2,kem_encaps,843027,788539,822326,984593,1.025,True,1.491
+Real Kyber-512 (PQClean reference C),kem_decaps,1213269,1130795,1201834,1410466,1.01,True,1.343
+Kyber-512 with DPSI-NTT v2,kem_decaps,982409,918659,963418,1146406,1.02,True,1.423
